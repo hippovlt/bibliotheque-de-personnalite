@@ -149,7 +149,7 @@ sous-sujets : hooks ; formats ; rythme ; CTA.
 - **Une suite de mails sur quatre angles** (plus de bon, moins de mauvais, et leurs contraires), croisés avec vitesse,
   risque, facilité. Source : `HwPXctiw_rY` [1:00:59].
 - **Jours et heures** (repris de Neil Patel) : le mercredi entre entreprises, de 10 h à midi ou de 13 h à 15 h, à
-  vérifier sur nos chiffres. Source : `pLhQOYMGa88` [32:36].
+  vérifier sur ses propres chiffres. Source : `pLhQOYMGa88` [32:36].
 
 ## Offre et vente
 
