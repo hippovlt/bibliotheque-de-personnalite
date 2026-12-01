@@ -24,5 +24,5 @@
 | Son site, page des avis | https://the-ecosystem.io/avis-matis-clouet | témoignages | 2026-11-13 | `IDENTITE.md`, « Son offre » (preuves affichées) | lue |
 | Insyder, son logiciel | https://insyder.io | site du logiciel | 2026-11-13 | `IDENTITE.md` | lue (accueil) |
 | Son profil Skool | https://www.skool.com/@matis-clouet-8724 | page publique | 2026-11-13 | | lue ; le groupe gratuit demande un compte |
-| Descriptions de 11 vidéos de sa chaîne | yt-dlp sans connexion | descriptions | 2026-11-13 |, | lues |
+| Descriptions de 11 vidéos de sa chaîne | yt-dlp sans connexion | descriptions | 2026-11-13 | | lues |
 | Google Books, Open Library, BnF, Amazon (fr et com), Babelio, recherche web, Wikidata | | catalogues | 2026-11-13 | | aucun livre de lui ; Google Books et Amazon.fr à refaire (refus de lecture automatique) |

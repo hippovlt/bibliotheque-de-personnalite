@@ -28,9 +28,10 @@ Quatre coachs pour Claude, chacun nourri des **idées publiques** d'un créateur
 
 ## S'en servir comme agent Claude
 
-1. Copiez ce dépôt dans votre projet (par exemple dans un dossier `personnalites/`).
-2. Copiez les fiches de `agents/` dans le dossier `.claude/agents/` de votre projet, et corrigez dans chaque fiche le
-   chemin du dossier de la personnalité si vous l'avez rangé ailleurs.
+1. Copiez les quatre dossiers (`hormozi/`, `clouet/`, `mickawu/`, `ralston/`) à la racine de votre projet : les fiches
+   les lisent à cet endroit.
+2. Copiez les fiches de `agents/` dans le dossier `.claude/agents/` de votre projet. Si vous rangez les dossiers
+   ailleurs, corrigez le chemin dans chaque fiche.
 3. Dans Claude Code, demandez par exemple : « Demande à perso-hormozi ce qu'il pense de mon offre », en donnant votre
    offre, votre cible et vos chiffres.
 4. Pour confronter plusieurs avis, posez la même question à deux ou trois coachs : chaque fiche liste ses désaccords

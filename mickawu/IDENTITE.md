@@ -106,9 +106,9 @@ Rien de tout cela n'est vérifié ; on ne le cite jamais comme un fait.
   pense que les deux marchent si la cible est bien choisie (`bdq-2fcyhZQ` [19:19]) ; ailleurs, un nom mal transcrit est
   sans doute le sien (`f3SYjtC1g_s` [24:18]).
 - **Le podcast de Clouet l'a reçu** : épisode « De 78K€ à 148K€ EN 30 JOURS grâce à cette méthode », LPDS Ep. 9,
-  2026-01-17 (`LRfXn5aTito`, et). Confirmé le 2026-11-13 : « Le Podcast du Scale » est le podcast de Clouet, et l'invité
+  2026-01-17 (`LRfXn5aTito`). Confirmé le 2026-11-13 : « Le Podcast du Scale » est le podcast de Clouet, et l'invité
   y annonce 78 000 € en août puis 148 000 € en septembre, le mois qu'il revendique. Trois passages lus, où Clouet parle
-  surtout recrutement (`CONSEILS.md`, « Le poste pensé comme une offre ») ; le note encore « à confirmer ».
+  surtout recrutement (`CONSEILS.md`, « Le poste pensé comme une offre »).
 - Il cite « l'écosystème » de Clouet pour son va-et-vient entre réseaux (`C_4_Rb_5bd4` [9:12]) ; il cite aussi Hormozi
   et Hamza Yacoubi comme références (`tYgu8p30cB4` [18:15] ; `QuV4bw3Ua3c` [10:07]).
 

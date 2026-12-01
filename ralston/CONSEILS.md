@@ -1,5 +1,9 @@
 # Caleb Ralston · conseils
 
+**Repères des sources** : [C h:mm] renvoie à son cours complet de 6 h 22, `Ch4Sl0POBhU` ; [D mm:ss] renvoie à son guide
+pour dirigeants de 1 h 08, `dBfh0cxNYfs`. Un `id` [minute] est l'identifiant d'une vidéo YouTube, un `reel code` celui d'un
+reel Instagram.
+
 ## Instagram
 
 Annexe : **`CONSEILS-instagram.md`**, séparée le 2026-11-13 quand la collecte complète l'a fait grossir. Cinq
@@ -310,3 +314,6 @@ Annexe : **`CONSEILS-etat-d-esprit.md`**, séparée le 2026-11-13. Cinq sous-suj
 positionnement ; crédibilité ; durée et attentes ; changer de sujet.
 
 ## Équipe et délégation
+
+Annexe : **`CONSEILS-equipe.md`**. Cinq sous-sujets : le fondateur ; recruter ; accueillir et former ; diriger les
+créatifs ; organiser.

@@ -2,6 +2,10 @@
 
 ## En une phrase
 
+Stratège américain de la marque personnelle, passé par l'équipe de Gary Vaynerchuk puis par les équipes de contenu
+d'Alex et Leila Hormozi, qui conseille aujourd'hui des fondateurs et des dirigeants sur une marque qui tient dans la
+durée et rapporte, et qui donne ses cours complets gratuitement sur YouTube.
+
 ## Repères
 
 | | |

@@ -9,7 +9,7 @@
 **L'hôte compte.** Dans plusieurs émissions, l'hôte est lui-même vendeur ou coach : ses idées sont marquées « (invité)
 ». `LRfXn5aTito` est le podcast de Clouet, qui y parle surtout recrutement.
 
-## Ce que disent ses chiffres (relevé du 2026-11-13, calculé sur)
+## Ce que disent ses chiffres (relevé du 2026-11-13, sur ses publications Instagram)
 
 - **Rythme** : 52 publications en octobre 2025 (à partir du 12), 72 en novembre, 40 en décembre, 98 en janvier 2026, 149
   en février, 109 en mars, **290 en avril**, 183 en mai, **aucune en juin, 2 en juillet, 1 en août**, 22 en septembre,

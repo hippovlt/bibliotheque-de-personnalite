@@ -5,8 +5,7 @@
 - **Trois familles d'accroche, la contre-courant en tête** : l'affirmation à contre-courant, la rupture visuelle, la
   question qui fait réfléchir ; en format court, deux à trois secondes pour arrêter le pouce ; les faits inattendus
   commencent à lasser. En relisant le top 10 % d'un client, il dit que le point commun était une phrase qui casse une
-  croyance du spectateur : la contre-courant n'est plus un style, c'est ce que la mesure fait ressortir. Source : (b) et
-  (c) hook-video, 3 ; `Ch4Sl0POBhU` [2:08:24] [2:10:27] ; `g8i0FYcJEAE` [1:23:36] ; `mPSxuquqxRw` [43:55] ;
+  croyance du spectateur : la contre-courant n'est plus un style, c'est ce que la mesure fait ressortir. Source : `Ch4Sl0POBhU` [2:08:24] [2:10:27] ; `g8i0FYcJEAE` [1:23:36] ; `mPSxuquqxRw` [43:55] ;
   `MJYqeLnem1c` [15:25] [16:26].
 - **L'accroche se réécrit par réseau, le corps reste** : le même rush est remonté pour chaque plateforme ; le milieu
   bouge peu, l'entrée change, parce qu'on ne cherche pas la même chose sur LinkedIn et sur TikTok. Source :
@@ -95,7 +94,7 @@
   d'avance ; relire le plan avec les yeux du sceptique, voire du râleur ; poser ces questions à la personne pendant le
   tournage et garder ses réponses au montage. Source : [C 0:16, C 6:14] ; `Ch4Sl0POBhU` [15:15] [17:18] [1:56:16] ;
   `ZFnVx5A55zA` [1:19:38] ; `U33bAgqIZAU` [57:02].
-- **Un public par contenu, pensé comme une personne réelle** : le dirigeant d'agence, ou un public secondaire, jamais
+- **Un public par contenu, pensé comme une personne réelle** : le client idéal, ou un public secondaire, jamais
   les deux dans un même court ; penser à quelqu'un qu'on connaît, pas à un avatar : cela décide des points abordés et
   surtout du ton. Source : [D 35:36] ; `r4hV7lAcP7M` [0:00] ; `-W-Fa5jtvaY` [0:00].
 - **La livraison** : choisir une personne précise et le ton qui lui parle ; dire « tu » à une seule personne, jamais «

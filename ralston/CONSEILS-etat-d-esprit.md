@@ -56,7 +56,7 @@
 - **Être connu pour une chose d'abord** (comme au lycée, « le quart-arrière »), deux ou trois au plus en profondeur, en
   montrant l'humain à côté ; élargir ensuite. Source : `mPSxuquqxRw` [29:14] ; `630SzMU5xa8` [10:15] ; `g8i0FYcJEAE`
   [7:09] ; `VFKYCq5Aqqc` [44:51] ; `4Hvk-qDOwPY` [0:00].
-- **Ne pas recopier moins qualifié que soi** : la veille donne des sujets, nos chiffres tranchent. Même plus qualifié,
+- **Ne pas recopier moins qualifié que soi** : regarder les autres donne des sujets, ses propres chiffres tranchent. Même plus qualifié,
   copier plafonne à la deuxième place : des marques arrivées à 80 % en imitant son ancienne équipe ne passeront jamais
   devant. Étudier les créateurs qui touchent vraiment la cible, pas les entreprises qui essaient ; parler aux clients en
   continu ; supposer qu'il faudra pivoter tous les six mois, car ce qui marchait il y a un an ne sert plus de référence.

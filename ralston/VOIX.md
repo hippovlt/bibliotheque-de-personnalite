@@ -71,6 +71,6 @@
 
 ## Ce que l'agent ne reprend jamais
 
-- Les noms de ses clients américains comme exemples dans nos contenus.
+- Les noms de ses clients américains comme exemples dans les contenus qu'on propose.
 - Le ton de coach motivationnel ; il n'en a pas, l'agent non plus.
 - Ses titres de podcast gonflés.

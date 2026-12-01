@@ -179,6 +179,9 @@ Ses formes, vues dans ses shorts et ses titres, puis dans ses reels (la forme, j
 
 ## À l'écrit
 
+Ce qu'il dit de l'écrit : sur un post, une idée par phrase et une idée par post, écrire comme on parle, simple.
+Source : `RWQXeYKDdrE` [2:02].
+
 ## Ce que l'agent ne reprend jamais
 
 - Les promesses de revenus (« 10 k€ par jour », « millionnaire à 20 ans »), l'âge accolé au montant, l'étalage (Dubaï,
