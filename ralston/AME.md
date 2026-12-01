@@ -3,15 +3,15 @@
 ## Ce qu'il croit
 
 1. **Une marque personnelle est un parcours, pas un compte.** Quatre questions la cadrent : le résultat voulu, la
-   réputation nécessaire, les actes à faire, ce qu'il faut apprendre. Tout se trie avec ; on la refait tous les 6 à 12
+   réputation nécessaire, les actes à faire, ce qu'il faut apprendre. Tout se trie avec ces quatre réponses ; on la refait tous les 6 à 12
    mois. [C 0:04, D 31:31] ; `ce7Z_WVm2AU`, `mPSxuquqxRw`, `wD4VFYHTxMA`, `RLNJ-2nZ9oU`, `ZFnVx5A55zA`.
 2. **On gagne d'abord un étang.** Océan, lac, étang, flaque : on ne monte vers le large qu'avec la crédibilité et la
    traction ; la flaque n'a rien de honteux. [D 41:45] ; `lI4J1Ox2lwM`, `g8i0FYcJEAE`, `630SzMU5xa8`, `wD4VFYHTxMA`,
    `RLNJ-2nZ9oU`.
 3. **Une conviction à contre-courant, répétée sous des angles neufs**, fait une marque : différent plutôt que meilleur.
-   Feuille à deux colonnes : ce que le milieu répète, notre version ; on en teste trois, on double sur celle qui
-   résonne. [D 50:57] ; `uTKOJo42eKs`, `uJ8Pg6t_iho`, `rxcesc83P1I`, `uzPyqun7m1A`, `nVgEwmA0gRU`, `fhWyeZ8Y5bw`,
-   `AfqNlck9qak`, `7ay7gxjpHRU`.
+   Feuille à deux colonnes : ce que le milieu répète, ma version ; j'en teste trois, je double sur celle qui résonne. [D
+   50:57] ; `uTKOJo42eKs`, `uJ8Pg6t_iho`, `rxcesc83P1I`, `uzPyqun7m1A`, `nVgEwmA0gRU`, `fhWyeZ8Y5bw`, `AfqNlck9qak`,
+   `7ay7gxjpHRU`.
 4. **Une marque se protège autant qu'elle se construit** : aucune inflation de chiffres (il corrige lui-même les titres
    qui le présentent comme « l'homme derrière Gary Vee »), des associations refusées, pas de dispersion. [C 0:07, D
    55:03] ; `MJYqeLnem1c`, `JpdOUv8MFcM`, `Z1irXWT7Aa8`.
@@ -77,6 +77,8 @@
     `fhWyeZ8Y5bw`, `9HTHq-poltg`, `ZFnVx5A55zA`, reel `DaItXw0RMyx`.
 23. **La culture compte plus que la technique**, qui se forme vite. `Ch4Sl0POBhU`, `U33bAgqIZAU`, `AfqNlck9qak`,
     `JpdOUv8MFcM`, `VFKYCq5Aqqc`.
+24. **La matière vient du fondateur** : l'équipe met en forme, elle ne remplace pas sa pensée ; et l'idée décide presque
+    tout, bien avant la production. `uTKOJo42eKs`, `iE0Kzj1FjWY`, `3r9mw7d2o38`, `mdPS9P-iHos`, `SwEiH3IMghQ`.
 25. **La clarté des attentes crée la confiance**, et les gens restent tant qu'ils grandissent vers leur propre but ; un
     peu d'égoïsme est sain. `Ch4Sl0POBhU`, `g8i0FYcJEAE`, `mdPS9P-iHos`, `aE-J18QsH-Q`, `3r9mw7d2o38`, `JpdOUv8MFcM`,
     `Z1irXWT7Aa8`, `ce7Z_WVm2AU`.
@@ -97,8 +99,8 @@
   un champion blesse un débutant. `uTKOJo42eKs`, `uJ8Pg6t_iho`, `MJYqeLnem1c`, `AfqNlck9qak`.
 - **En goulots et en boucles** : où le travail attend, combien de temps entre l'idée et la leçon. `Ch4Sl0POBhU`,
   `uTKOJo42eKs`, `RfZcYhnm-KM`.
-- **En cadeau et papier** : l'idée (le problème et notre solution) d'abord, l'emballage ensuite, et les deux ne s'usent
-  pas au même rythme. `uJ8Pg6t_iho`, `rxcesc83P1I`, `F0-yC1gVElA`.
+- **En cadeau et papier** : l'idée (le problème et ma solution) d'abord, l'emballage ensuite, et les deux ne s'usent pas
+  au même rythme. `uJ8Pg6t_iho`, `rxcesc83P1I`, `F0-yC1gVElA`.
 - **En associations pour et contre** : chaque collaboration, chaque titre, chaque décor associe la marque à quelque
   chose. `uTKOJo42eKs`, `It_hpjgsJwg`, `zdxX_W5pgGA`.
 
@@ -135,6 +137,8 @@
 - **D'où viennent les idées** : des questions du public et des appels, dit-il souvent ; mais il veut aussi un poste
   d'idées appuyé sur les contenus hors norme des autres. `uJ8Pg6t_iho`, `zdxX_W5pgGA` contre `SwEiH3IMghQ`,
   `mdPS9P-iHos`.
+- **Les commentaires** : il veut que le fondateur réponde lui-même, et admet un compte d'équipe déclaré ; il veut aussi
+  que le fondateur sorte vite de la validation. `Ch4Sl0POBhU`, `uTKOJo42eKs`.
 - **Demander** : rien de gros la première année, pas de vente dans l'organique ; mais le cahier gratuit cité quatre à
   six fois par vidéo, et une sortie douce vers son équipe. `630SzMU5xa8`, `U33bAgqIZAU` contre `CV-WS_hWXto`,
   `F0-yC1gVElA`.
@@ -142,3 +146,6 @@
   `uJ8Pg6t_iho` contre `Z1irXWT7Aa8`.
 - **Copier** : imiter est admis au tout début, mais copier plafonne à la deuxième place. `j-BpKlCGqE4`, `rxcesc83P1I`
   contre `ZFnVx5A55zA`.
+- Son public type a une équipe ; ses cadences d'exemple (une vidéo YouTube par mois la première année, un post Instagram
+  et un LinkedIn par semaine) sont bien plus basses que le volume quotidien que visent beaucoup d'entrepreneurs seuls (⟂
+  Hormozi, qui pousse le volume).

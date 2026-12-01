@@ -33,10 +33,9 @@ société d'investissement.
 - Avant Acquisition.com, il fonde avec Leila Hormozi Gym Launch, Prestige Labs et ALAN (selon acquisition.com, lu le
   2026-11-12).
 - 2021 : Gym Launch et Prestige Labs cédés à un fonds pour 46,2 M$ selon acquisition.com (relu le 2026-11-12) ; d'autres
-  sources parlent d'une part de 66 % pour ce montant ; lui dit « un peu moins de 50 M$ » (transcription non publiée),
-  et, dans $100M Money Models, avoir vendu 66 % de Gym Launch pour 46,2 M$ (p. 1 [10]). La même année, ALAN est racheté
-  par un acheteur du secteur, payé en actions, sans montant publié (selon acquisition.com). À ne pas citer sans « selon
-  ».
+  sources parlent d'une part de 66 % pour ce montant ; lui dit « un peu moins de 50 M$ », et, dans $100M Money Models,
+  avoir vendu 66 % de Gym Launch pour 46,2 M$ (p. 1 [10]). La même année, ALAN est racheté par un acheteur du secteur,
+  payé en actions, sans montant publié (selon acquisition.com). À ne pas citer sans « selon ».
 - 2020 : cofonde Acquisition.com, qui prend des parts dans des entreprises rentables pour les faire grandir (selon
   acquisition.com). Le site dit que le portefeuille a dépassé 250 M$ de revenu annuel en quatre ans ; d'autres sources
   donnent 200 à 250 M$.
@@ -45,20 +44,27 @@ société d'investissement.
 
 ## Ce qu'il dit de ses chiffres
 
-- Il dit 35 000 contenus en 40 mois, environ 4 M$ dépensés, 7,8 millions d'abonnés au total (transcription non publiée,
-  « Ce qu'il dit de ses chiffres »).
-- Il dit 3 milliards d'affichages en un an et plus de 106 M$ de ventes en un week-end au lancement d'un livre
-  (transcription non publiée) ; ailleurs, il dit que Money Models a fait plus de 106 M$ en 72 heures et battu le record
-  Guinness du livre de non-fiction vendu le plus vite (transcription non publiée, vers le 2026-10-29).
+- Il dit 35 000 contenus en 40 mois, environ 4 M$ dépensés, 7,8 millions d'abonnés au total (« Ce qu'il dit de ses
+  chiffres »).
+- Il dit 3 milliards d'affichages en un an et plus de 106 M$ de ventes en un week-end au lancement d'un livre ;
+  ailleurs, il dit que Money Models a fait plus de 106 M$ en 72 heures et battu le record Guinness du livre de
+  non-fiction vendu le plus vite (vers le 2026-10-29).
 - Il dit que ses six vidéos les plus vues d'un trimestre n'ont fait aucune vente (`21flGkcZO3A`).
-- Il dit 14 ans d'entreprise, dix entreprises passées à 10 M$ par an et trois à 100 M$ (transcription non publiée, vers
-  le 2026-10-31) ; plus de 200 personnes chez Acquisition.com (transcription non publiée, vers le 2026-10-22).
-- Dans ses livres, il dit : un portefeuille à 250 M$ par an et plus de 20 000 contacts par jour (Leads p. 1 [4:05-4:22])
-  ; 36 dollars tirés de chaque dollar de publicité, en moyenne sur sa carrière (Offers p. 1 [5:55] ; Leads p. 1) ; chez
-  Acquisition.com, environ 30 000 contacts par mois sans publicité ni démarchage, pour une équipe de contenu d'environ
-  100 000 dollars par mois (Leads p. 9 [14] ; Lost Chapters ch. 24 [22:37]) ; deux sociétés à affiliés à 75 M$ avec 5
-  000 affiliés (Leads p. 10 [3-6]) ; quatre ans de podcast, deux épisodes par semaine, avant le top 100 (Leads p. 4
-  [41:18]). Il présente Leila Hormozi comme son associée, celle qui a bâti l'équipe (Money Models).
+- Il dit 14 ans d'entreprise, dix entreprises passées à 10 M$ par an et trois à 100 M$ (vers le 2026-10-31) ; plus de
+  200 personnes chez Acquisition.com (vers le 2026-10-22).
+- Dans ses livres, il dit : un portefeuille à 250 M$ par an et plus de 20 000 contacts par jour (Leads p. 1
+  [4:05-4:22]) ; 36 dollars tirés de chaque dollar de publicité, en moyenne sur sa carrière (Offers p. 1 [5:55] ; Leads
+  p. 1) ; chez Acquisition.com, environ 30 000 contacts par mois sans publicité ni démarchage, pour une équipe de
+  contenu d'environ 100 000 dollars par mois (Leads p. 9 [14] ; Lost Chapters ch. 24 [22:37]) ; deux sociétés à affiliés
+  à 75 M$ avec 5 000 affiliés (Leads p. 10 [3-6]) ; quatre ans de podcast, deux épisodes par semaine, avant le top 100
+  (Leads p. 4 [41:18]). Il présente Leila Hormozi comme son associée, celle qui a bâti l'équipe (Money Models).
 - Son site dit (lu le 2026-11-12) : 10 000 entreprises conseillées, un NPS de 81, 97,1 % de clients gardés, 12 000
   participants aux ateliers, plus de 12 millions d'abonnés cumulés pour Alex et Leila Hormozi. Le même site précise que
   leurs résultats ne sont pas typiques et qu'ils ne suivent pas les résultats de leurs élèves.
+
+## Pourquoi l'écouter
+
+Le meilleur garde-fou contre la course aux vues : il mesure le contenu en argent, cherche la preuve d'abord et pense en
+processus (supprimer avant d'automatiser). Sa limite pour une petite entreprise : une machine de production énorme et
+une audience de millions ; ses ordres de grandeur ne valent pas pour un compte à quelques centaines de vues médianes. À
+noter : Caleb Ralston a dirigé des équipes de contenu pour Alex et Leila Hormozi.

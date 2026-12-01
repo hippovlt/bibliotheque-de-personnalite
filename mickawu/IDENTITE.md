@@ -31,11 +31,11 @@ ses ventes.
   (`_0emxgrJf-k` [24:33] [25:33] ; `E5pkODocu7U` [6:08] ; `mF_jszSh8P0` [12:11]).
 - **Prix** : non affiché, donné pendant l'appel ; garantie de remboursement prévue au contrat, conditions à l'appel.
 - **Entrée** : « Commente GO » sur Instagram, réservation d'appel sur le site, message WhatsApp ; pour les entreprises à
-  3 000 à 10 000 € par mois, son second compte.
+  3 000 à 10 000 € par mois, son second compte (`R5o5gvWYor8` [8:14] ; `mF_jszSh8P0` [2:00]).
 - **Montée** : de 0 à 5 000 € par mois d'abord, puis de 5 000 à 50 000 ou 100 000 € (`yyL_pohGdEk` [3:03] ;
   `_0emxgrJf-k` [24:33]).
 - **Événement** : « AUDACE Experience », une soirée à Paris le 5 décembre (année non écrite, sans doute 2026, à
-  confirmer), 50 € la place, environ 200 entrepreneurs annoncés.
+  confirmer), 50 € la place, environ 200 entrepreneurs annoncés (billetterie).
 - **Ce qu'il en dit dans ses podcasts** (2025-2026, non vérifié) : au grand public, trois prix, 3 600 €, 2 700 € plus 5
   % des gains, 1 800 € plus 20 % (les pourcentages arrêtés), panier moyen 2 700 € (`dY5Uo1iK2M0` [9:11], mars 2026) ;
   aux entreprises, depuis environ décembre 2025, 8 000, 15 000 et 30 000 €, lancées en les proposant à ses clients et à
@@ -69,11 +69,13 @@ ses ventes.
 
 ## Son équipe (ce qu'il en dit)
 
-- Une quinzaine de coachs, tous anciens élèves, et une coach de vente.
+- Une quinzaine de coachs, tous anciens élèves, et une coach de vente (`_0emxgrJf-k` [25:33] ; `GEbv3DugTXo` [15:15] ;
+  légendes du 2026-09-23 et du 2026-10-21).
 - Une personne qui répond aux messages privés et lui remonte les objections ; un monteur à plein temps qui forme les
   autres, des monteurs pour le vertical, un assistant pour les e-mails (`mF_jszSh8P0` [14:12] ; `_0emxgrJf-k` [24:33] ;
   `I4bNfi2hf4M` [1:30:40]).
-- Il dit aussi « plus de 200 000 € par mois sans aucun salarié » : prestataires ou salariés, à confirmer.
+- Il dit aussi « plus de 200 000 € par mois sans aucun salarié » (légende du 2026-04-18) : prestataires ou salariés, à
+  confirmer.
 - Ses podcasts (mars à septembre 2026) : un responsable du contenu vertical, un du contenu horizontal, des monteurs, un
   responsable de la livraison, six coachs, une équipe de vente formée par lui, tous anciens élèves sauf les monteurs,
   souvent pris parmi ses abonnés (`dY5Uo1iK2M0` [15:19] ; `tYgu8p30cB4` [27:24] ; `ueyibIQJPKw` [31:28]) ; sa mère
@@ -116,3 +118,12 @@ Rien de tout cela n'est vérifié ; on ne le cite jamais comme un fait.
 
 - Des vidéos de tiers analysent ou critiquent sa formation (TrustWho, Benjamin Bayard, sur YouTube) : repérées le 13/11,
   **non lues**, écartées de la collecte. Aucun jugement ici.
+
+## Pourquoi l'écouter
+
+Le plus Instagram des quatre coachs : il y publie en rafales, y vend tout, et pense le contenu comme ce qui fait le
+travail du vendeur. Ce qu'il apporte d'abord : les éléments différenciants, la preuve montrée plutôt que dite, la
+livraison filmée (extraits de coaching), chaque conseil relié à un résultat client, la fiche de la cible qui fait les
+sujets. Sa limite : un marché grand public de « gagner de l'argent en ligne », des promesses de revenus, des chiffres
+invérifiables, des volumes de messages et des manœuvres qu'il vaut mieux écarter (`CONSEILS.md`, « Ce qu'il vaut mieux
+ne pas reprendre »). C'est un créateur bien plus gros qu'un débutant.

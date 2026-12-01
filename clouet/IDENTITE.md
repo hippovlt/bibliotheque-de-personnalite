@@ -28,7 +28,7 @@ enseigne aux coachs, consultants et agences comment transformer leur contenu en 
 
 - Il dit avoir commencé le marketing vers 15 ans, avec un premier mentor, et ne pas avoir eu son bac (masterclass
   `dabp7eJEisA`).
-- Il dit avoir 22 ans dans ses vidéos de 2025 (transcription non publiée) et vivre à Dubaï.
+- Il dit avoir 22 ans dans ses vidéos de 2025 et vivre à Dubaï.
 - Il dit avoir commencé en accompagnant un à un des gens de son entourage, puis élargi en publiant (`qOw8vO65mK4`
   [11:17]) ; avoir passé un an sur Instagram avec seulement des stories (`DftMHrtTnfs` [1:15:53]) ; avoir pris 1 800 à 2
   000 appels de vente en un an avant de déléguer (`RppXrXRbPkk` [21:20]).
@@ -44,9 +44,9 @@ enseigne aux coachs, consultants et agences comment transformer leur contenu en 
 
 ## Son entreprise (ce qu'il en dit)
 
-- Une offre hybride, « fait avec vous » et « fait pour vous », à partir d'environ 5 000 € (il dit, `D5ZFpDG01o8` [56:49]
-  ; `DftMHrtTnfs` [1:11:52]) ; une continuité mensuelle ; un modèle au pourcentage avec entrée au capital (`rUBjoTYGks4`
-  [4:03]).
+- Une offre hybride, « fait avec vous » et « fait pour vous », à partir d'environ 5 000 € (il dit, `D5ZFpDG01o8`
+  [56:49] ; `DftMHrtTnfs` [1:11:52]) ; une continuité mensuelle ; un modèle au pourcentage avec entrée au capital
+  (`rUBjoTYGks4` [4:03]).
 - Une équipe en trois pôles : il dit un setter, deux vendeurs, une assistante, quatre personnes au suivi client avec un
   responsable, une acquisition volontairement légère (`-VvCKPEpamo` [17:13] ; `ehNTW0DhCTU` [1:01]) ; il dit qu'avec
   l'IA son équipe de dix fait le travail de trente (`CJwNgP7RFV0` [12:09]).
@@ -70,9 +70,9 @@ rien remplir. Le site se présente comme sa page officielle ; tout chiffre y est
 - **Prix** : non affiché, dit « sur mesure » ; donné pendant un appel de qualification gratuit, selon le chiffre
   d'affaires et les objectifs. Ailleurs, il dit « à partir d'environ 5 000 € » (section précédente).
 - **Entrée** : sur candidature seulement (formulaire de l'accueil, rappel annoncé sous 48 heures), puis un appel de
-  qualification. Ses descriptions de vidéos y renvoient pour « vérifier l'éligibilité » à son « incubateur de scaling »
-  ; une page d'offre « sales team » faite pour le client (`go.the-ecosystem.io/salesteam`, citée dans `EYvaha-6qUI`) ne
-  mène plus nulle part le 13/11.
+  qualification. Ses descriptions de vidéos y renvoient pour « vérifier l'éligibilité » à son « incubateur de
+  scaling » ; une page d'offre « sales team » faite pour le client (`go.the-ecosystem.io/salesteam`, citée dans
+  `EYvaha-6qUI`) ne mène plus nulle part le 13/11.
 - **Preuves affichées** : 4,9 sur 5 sur plus de 120 avis, plus de 750 entreprises accompagnées (650 dans sa vidéo de
   septembre 2026), des témoignages chiffrés de clients en vidéo ; aucune note tenue par un tiers. Le site est écrit pour
   les recherches « avis » et « arnaque » sur son nom (titres, questions de la FAQ).
@@ -92,3 +92,12 @@ Rien de tout cela n'est vérifié ; on ne le cite jamais comme un fait.
 - Il dit 88 % de présence sur 188 appels, puis 93 % (`DftMHrtTnfs` [44:32] ; `rNNmgBJON3E` [2:01]).
 - Il dit que ses clients ont consommé 1 h 15 de son contenu en moyenne avant d'acheter (`8fOSy98TZEU`), chiffre qu'il
   corrige ailleurs en 2 h 15 à 2 h 30 (`uzvp_9jD5Ys` [9:12]).
+
+## Pourquoi l'écouter
+
+Le plus concret des quatre sur la conversion : du reel au profil, aux stories, au message privé, à l'appel, avec des
+étapes, des délais et des scripts ; et, avec ses contenus plus récents, sur la présence aux appels, l'accueil client,
+les procédures écrites et le recrutement. Il parle français et vise des indépendants et des agences, plus proches d'une
+petite entreprise de services que les dirigeants de Ralston ; il vend lui-même de l'IA aux entreprises. Sa limite : un
+marché d'infopreneurs, des promesses de revenus et des chiffres invérifiables, un vocabulaire à bannir en public, et des
+volumes de démarchage qu'une règle de prudence interdit (`CONSEILS.md`, « Ce qu'il vaut mieux ne pas reprendre »).

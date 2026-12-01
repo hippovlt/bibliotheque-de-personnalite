@@ -19,6 +19,9 @@
    `DX72oKQsgA5`.
 5. **Une idée pèse ce que pèse le résultat client qui la porte** : chaque conseil se relie à un client nommé. Source :
    `mF_jszSh8P0` [29:27] ; `bdq-2fcyhZQ` [12:10] ; `R5o5gvWYor8` [2:04] ; `DVJ49B1DLXM`.
+6. **La satisfaction client est le moteur de toute l'entreprise** : elle fait les témoignages, la conversion et le
+   rachat. Source : `_0emxgrJf-k` [6:08] ; `qYnClUfqw1E` [2:05] ; `-oDAtTa1es8` [17:27] ; `dETxpz4HahM` [14:16] ;
+   `E5pkODocu7U` [6:08] ; `vTads1uwMmY` [40:45] ; `QuV4bw3Ua3c` [28:23] ; `C_4_Rb_5bd4` [16:16].
 7. **Tout part de la cible** (son « avatar ») : sujets, langage, prix, offre ; la première cible est souvent son ancien
    soi. Source : `mF_jszSh8P0` [5:04] ; `IEqyCwxR3c8` [1:13:12] ; `bdq-2fcyhZQ` [19:19] ; `R5o5gvWYor8` [8:14] ;
    `yyL_pohGdEk` [10:10] ; `dETxpz4HahM` [8:13] ; `C_4_Rb_5bd4` [32:36] ; `wkK9Gdim1iM` [15:14].
@@ -33,10 +36,11 @@
     [13:11] ; `WZpdAeIpFh4` [6:02] ; `KGfbArXeGt0` [1:00].
 12. **On copie d'abord ce qui marche**, on se démarque ensuite. Source : `PcLWrTxluzA` [2:02] ; `bdq-2fcyhZQ` [8:06] ;
     `CAqqzQJarkk` [36:39] ; `jhfbxY00_20` [2:23:57].
-13. **La légitimité perçue compte plus que la légitimité réelle.** C'est la croyance qui le mène le plus loin de nos
-    règles (« Ses tensions »). Source : `f3SYjtC1g_s` [22:17] [24:18] ; `IEqyCwxR3c8` [1:37:40] ; `DYQSvjkMAoT`.
-14. **Plus on parle de son offre, plus on vend.** Source : `E5pkODocu7U` [6:08] ; `mF_jszSh8P0` [20:18] ; `DXAvrcpDAPV`
-    ; `DULNov-jDYd`.
+13. **La légitimité perçue compte plus que la légitimité réelle.** C'est la croyance qui le mène le plus loin des règles
+    de prudence courantes (« Ses tensions »). Source : `f3SYjtC1g_s` [22:17] [24:18] ; `IEqyCwxR3c8` [1:37:40] ;
+    `DYQSvjkMAoT`.
+14. **Plus on parle de son offre, plus on vend.** Source : `E5pkODocu7U` [6:08] ; `mF_jszSh8P0` [20:18] ;
+    `DXAvrcpDAPV` ; `DULNov-jDYd`.
 15. **Le prix se mérite par la preuve** : commencer bas pour les témoignages, monter quand les preuves s'accumulent, ne
     jamais dépasser ce que la cible peut payer. Source : `-oDAtTa1es8` [17:27] ; `KYnYDbBbFuk` [58:30] ; `a5ArQ1cPbaY`
     [1:00] ; `yyL_pohGdEk` [10:10] ; `DUg7W_bjFZ9` ; `DVzfXJpjKdo`.
@@ -140,8 +144,8 @@
 
 - **La différence avant la confirmation** : il dit que le public fuit ce qui ressemble au reste ; Clouet, qu'il a besoin
   qu'on lui rappelle les mêmes bases (« Confirmer plutôt qu'innover »).
-- **Tout sur Instagram, rien à posséder** : pas de liste mail, la vente en message privé ; Clouet veut posséder le lien,
-  Hormozi une liste tenue (« L'ordre des opérations »).
+- **Tout sur Instagram, rien à posséder** : pas de liste mail, la vente en message privé ; Clouet veut posséder le lien
+  , Hormozi une liste tenue (« L'ordre des opérations »).
 - **Le prix bas d'abord, et dit à l'appel** : Clouet veut un prix qui surprend, Hormozi un prix dit tôt.
 - **La livraison filmée comme format principal** (extraits de coaching publiés), plus loin que chez les trois autres.
-- **L'appel répété partout** :
+- **L'appel répété partout** : ⟂ Ralston, qui ne demande rien de gros la première année.

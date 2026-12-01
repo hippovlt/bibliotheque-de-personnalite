@@ -23,8 +23,8 @@
 6. **Ne jamais vendre au premier message.** On donne, on écoute le problème du moment, on redonne, puis on propose
    l'appel ; le setting est une relation. Source : `EYvaha-6qUI`, « Le setting par message privé, en 5 temps » ;
    `uzvp_9jD5Ys` [19:24] ; `09a_B8KZURM` [7:05] ; `hpf_S8bqjwk` [12:09].
-7. **Peu d'attention, mais la bonne.** Ses reels viraux hors sujet ont amené des milliers d'abonnés qui n'achètent rien
-   ; il dit que 3 000 à 7 000 abonnés, ou 5 000 par réseau, suffisent à un gros chiffre ; une audience se juge à ce
+7. **Peu d'attention, mais la bonne.** Ses reels viraux hors sujet ont amené des milliers d'abonnés qui n'achètent
+   rien ; il dit que 3 000 à 7 000 abonnés, ou 5 000 par réseau, suffisent à un gros chiffre ; une audience se juge à ce
    qu'elle regarde et achète, pas à son nombre ; cinq appels très qualifiés valent plus que des milliers de vues,
    l'engagement plus que le nombre d'abonnés. Source : `dabp7eJEisA` [33:26] [32:27] ; `DftMHrtTnfs` [6:05] [3:56:03] ;
    `RWQXeYKDdrE` [1:01] ; `H4H8GcVXm00` [3:04] ; `LzajWYArNuI` [7:07] ; `H6LrEHUSVb0` [3:02] ; `-VvCKPEpamo` [8:05] ;
@@ -55,8 +55,8 @@
     `-VvCKPEpamo` [30:22] ; `rUBjoTYGks4` [20:22] ; `D5ZFpDG01o8` [1:00:53] ; `Kq3xmctxyTk` [0:00] (short) ; `reel
     DTK9tBJjG7C` [0:00] ; `reel DS7llnADMLZ` [0:00] ; `reel DL7DmLDiGy5` [0:00].
 14. **La vente se gagne avant l'appel.** Le marketing en fait l'essentiel ; un problème de vente est un problème de
-    conscience ou de confiance ; ses appels sont des encaissements. Source : `f6pbIh72dzs` [7:05] ; `OdLq3ciF47s` [7:05]
-    ; `H6LrEHUSVb0` [5:04] ; `h440tWauhRo` [14:12] ; `xHMxnqQNEuc` [6:05] ; `reel DT-mj6aDFpo` [0:00] ; `reel
+    conscience ou de confiance ; ses appels sont des encaissements. Source : `f6pbIh72dzs` [7:05] ; `OdLq3ciF47s`
+    [7:05] ; `H6LrEHUSVb0` [5:04] ; `h440tWauhRo` [14:12] ; `xHMxnqQNEuc` [6:05] ; `reel DT-mj6aDFpo` [0:00] ; `reel
     DRuYL71DEf9` [0:00] ; `reel DAdywpBivKX` [0:00].
 15. **Faire plus, plus vite, avant de faire nouveau** : le volume et la vitesse avant la nouveauté ; répéter un système
     qui marche plutôt que chercher l'idée brillante ; le volume chasse la chance. Source : `DftMHrtTnfs` [2:02:36]
@@ -73,8 +73,8 @@
     `Nrm-IZcbyMY` [46:39] ; `_XkEheCqGVg` [48:55] ; `reel DU3W48VDD6E` [0:00] ; `reel DOtM7VMDGol` [0:00] ; `reel
     DTxuYdcDFFu` [0:00] ; `reel DSnLST6jCQ5` [0:00].
 18. **Parler sans arrêt à la cible est la vraie étude de marché** ; les réponses sont chez ses clients. Source :
-    `DftMHrtTnfs` [57:41] ; `f6pbIh72dzs` [18:13] ; `LzajWYArNuI` [8:08] ; `-VvCKPEpamo` [29:21] ; `xHMxnqQNEuc` [18:17]
-    ; `rkqmLV2tunI` [0:00] (short).
+    `DftMHrtTnfs` [57:41] ; `f6pbIh72dzs` [18:13] ; `LzajWYArNuI` [8:08] ; `-VvCKPEpamo` [29:21] ; `xHMxnqQNEuc`
+    [18:17] ; `rkqmLV2tunI` [0:00] (short).
 19. **La transparence vend** : montrer ses vrais chiffres, ses stagnations, ses défauts, et retourner ses faiblesses en
     forces. Source : `QcxVlMMGH7c` [24:18] [25:18] ; `DftMHrtTnfs` [4:05:11] ; `5Tke_KeJ-zc` [26:17] ; `nmc-y9kPPDE`
     [4:05] ; `reel DTvUFx4jFBL` [0:00] ; `reel DP3foGujRMW` [0:00].
@@ -85,14 +85,15 @@
 21. **L'IA augmente les gens, l'humain relie** : à l'ère de l'IA, se montrer et humaniser son compte redevient un
     avantage ; l'IA rend plus productif sans remplacer. Ses reels en font une preuve : l'humain visible et la rencontre
     en vrai, « le dernier rempart contre l'IA ». Source : `smDHRDut8f4` [5:05] ; `j4hInHhimc8` [9:08] ; `dabp7eJEisA`
-    [8:49] [26:08] ; `DftMHrtTnfs` [1:16:54] ; `5HB0oe_Muc4` [8:08] ; `xdcE_aIMtlY` ; `hGrYCjHmULA` ; `reel DbKwjQyNBaS`
-    ; `reel DaIW1MINKKl` ; `reel DZnQwgjNCQV` ; `reel DXR6oG-jC56` ; `reel DYw4pqvtxGc` ; `reel DZKADOdtX4L` ; `reel
-    DSnLST6jCQ5` [0:00] (quand tout se copie, la marque reste le seul rempart) ; `reel DVJNxRbjLbq` [0:00].
-22. **Le contenu est le premier levier de toute entreprise, et un actif qui compose** ; la prospection et la publicité
-    sont linéaires. Source : `8fOSy98TZEU` [8:06] ; `81s743lSZL0` [1:01] ; `hpf_S8bqjwk` [1:00] ; `Lcj_iMVBAmc` [11:10]
-    ; `RWQXeYKDdrE` [1:01] ; `i6le6iBWFdo` [3:02] ; `h440tWauhRo` [14:12] ; `_XkEheCqGVg` [59:05] ; `nEyzMH0lHGg` ;
-    `reel DVJUUMGjMI7` [0:00] (le levier le plus facile à multiplier) ; `reel DUbDCy2jPUA` [0:00] ; `reel DTX0LBEjHdA`
+    [8:49] [26:08] ; `DftMHrtTnfs` [1:16:54] ; `5HB0oe_Muc4` [8:08] ; `xdcE_aIMtlY` ; `hGrYCjHmULA` ; `reel
+    DbKwjQyNBaS` ; `reel DaIW1MINKKl` ; `reel DZnQwgjNCQV` ; `reel DXR6oG-jC56` ; `reel DYw4pqvtxGc` ; `reel
+    DZKADOdtX4L` ; `reel DSnLST6jCQ5` [0:00] (quand tout se copie, la marque reste le seul rempart) ; `reel DVJNxRbjLbq`
     [0:00].
+22. **Le contenu est le premier levier de toute entreprise, et un actif qui compose** ; la prospection et la publicité
+    sont linéaires. Source : `8fOSy98TZEU` [8:06] ; `81s743lSZL0` [1:01] ; `hpf_S8bqjwk` [1:00] ; `Lcj_iMVBAmc`
+    [11:10] ; `RWQXeYKDdrE` [1:01] ; `i6le6iBWFdo` [3:02] ; `h440tWauhRo` [14:12] ; `_XkEheCqGVg` [59:05] ;
+    `nEyzMH0lHGg` ; `reel DVJUUMGjMI7` [0:00] (le levier le plus facile à multiplier) ; `reel DUbDCy2jPUA` [0:00] ;
+    `reel DTX0LBEjHdA` [0:00].
 23. **L'organique d'abord, la publicité ne fait qu'amplifier**, une fois l'offre validée. Source : `DftMHrtTnfs`
     [4:30:38] [2:18:48] ; `81s743lSZL0` [1:01] ; `09a_B8KZURM` [10:07] ; `h440tWauhRo` [13:12] ; `D5ZFpDG01o8` [26:27] ;
     `RppXrXRbPkk` [29:28] ; `reel DU-yKd8jN0f` [0:00] ; `reel DTYCTOHjH_e` [0:00] ; `reel DQPOUCPkgj1` [0:00].
@@ -101,8 +102,8 @@
     `cgX_UtDi7WQ` [23:20].
 25. **L'argent est dans les relances** : une présence sans pression garde l'élan. Source : `DftMHrtTnfs` [2:10:43] ;
     `-VvCKPEpamo` [8:05] ; `uzvp_9jD5Ys` [19:24] ; `Z6pWTkioc64` [40:35] (invité).
-26. **Sans suivi des chiffres, aucune croissance** ; le suivi est le travail du patron, l'analyse, l'IA la fait. Source
-    : `DftMHrtTnfs` [5:04:01] ; `EYvaha-6qUI` [2:01] [15:10] ; `EN3FZPejYWE` [24:25] ; `-VvCKPEpamo` [12:07] ;
+26. **Sans suivi des chiffres, aucune croissance** ; le suivi est le travail du patron, l'analyse, l'IA la fait.
+    Source : `DftMHrtTnfs` [5:04:01] ; `EYvaha-6qUI` [2:01] [15:10] ; `EN3FZPejYWE` [24:25] ; `-VvCKPEpamo` [12:07] ;
     `CJwNgP7RFV0` [14:12] ; `reel DU-xEkPjHxy` [0:00] ; `reel DP_Sdw5kupT` [0:00] ; `reel DQPOUCPkgj1` [0:00].
 27. **La valeur d'un client sur la durée compte plus que son coût d'acquisition** : garder chaque client à vie et lui
     proposer la suite ; une croissance sans rétention est un château de sable. Source : `dabp7eJEisA` [11:47] ;
@@ -123,8 +124,8 @@
     DdBoQegtmiO` ; `reel DXKDJ8ljBrl` ; `reel DdTwlDyN8dw` ; `reel DVgvUtjjIvm` ; `reel Daf6OFht2UU` ; `reel
     DSnLST6jCQ5` [0:00] (une personne qui porte une fonction entière, le meilleur investissement) ; `reel DU2x_XcDM1J`
     [0:00] ; `reel DUas-wnjIDI` [0:00].
-31. **Une seule source de vérité** pour les procédures, les données et les indicateurs. Source : `DftMHrtTnfs` [3:29:47]
-    ; `nmc-y9kPPDE` [4:05] ; `Sw_hOtRlDv4` [0:00] (short).
+31. **Une seule source de vérité** pour les procédures, les données et les indicateurs. Source : `DftMHrtTnfs`
+    [3:29:47] ; `nmc-y9kPPDE` [4:05] ; `Sw_hOtRlDv4` [0:00] (short).
 32. **La productivité est un choix de levier, pas d'intensité** : chaque tâche a une valeur horaire. Source :
     `MzLNMRhMjUo` [35:26] ; `h440tWauhRo` [48:49] ; `DftMHrtTnfs` [3:14:34] ; `RWQXeYKDdrE` [7:05] ; `f6pbIh72dzs`
     [12:08].
@@ -140,8 +141,8 @@
     DaQcSAnN2E_` ; `reel DZKADOdtX4L` ; `reel DXWpY3BjHeS` ; `reel DbsZcwUNk3Y`.
 36. **La constance quotidienne se compose, une pause casse la courbe** ; prolonge la croyance 22. Source : `81s743lSZL0`
     [12:10] ; `hpf_S8bqjwk` [9:07] ; `h440tWauhRo` [1:00:58] ; `reel Dbab5KQtAy1` ; `reel DZSGJ0lNh5_` ; `reel
-    Dah0kx2NwLt` ; `reel DVVzOR8DCmo` ; `reel DAdywpBivKX` [0:00] (tout marketing marche si on le tient assez longtemps)
-    ; `reel DUbDCy2jPUA` [0:00] ; `reel DP3foGujRMW` [0:00].
+    Dah0kx2NwLt` ; `reel DVVzOR8DCmo` ; `reel DAdywpBivKX` [0:00] (tout marketing marche si on le tient assez
+    longtemps) ; `reel DUbDCy2jPUA` [0:00] ; `reel DP3foGujRMW` [0:00].
 37. **La vitesse d'exécution bat la taille** : faire en une semaine le volume d'un mois, appliquer sous 48 à 72 heures,
     80 % maintenant plutôt que 100 % jamais ; compresser le temps, les actions de deux semaines en une (vue seulement
     dans ses reels, anciens compris ; rejoint son obsession de la vitesse). Source : `reel DaAQXwFtU7Y` ; `reel
@@ -149,8 +150,8 @@
     `reel DPvd_rBDIA8` [0:00].
 38. **Viser grand : on obtient ce qu'on tolère.** Des standards au-dessus de la moyenne du marché, des objectifs
     démesurés, dix fois plus d'actions qu'on ne croit ; on change de stratégie, jamais d'objectif ; la difficulté est la
-    même pour un petit ou un grand but. Source : `QcxVlMMGH7c` [6:06] ; `RWQXeYKDdrE` [5:04] ; `reel DUktA2RjPXS` [0:00]
-    ; `reel DTNyhTTjHbJ` [0:00] ; `reel DTAxObRDPdk` [0:00].
+    même pour un petit ou un grand but. Source : `QcxVlMMGH7c` [6:06] ; `RWQXeYKDdrE` [5:04] ; `reel DUktA2RjPXS`
+    [0:00] ; `reel DTNyhTTjHbJ` [0:00] ; `reel DTAxObRDPdk` [0:00].
 39. **Les réseaux sont un système de vente, et le profil remplace la page d'atterrissage.** Ni vitrine ni image de
     marque : contenu, conversation, appel ; les publicités mènent au profil, jamais à une page ou à une vidéo de vente.
     Source : `DftMHrtTnfs` [4:43:46] [6:05] ; `reel C_3NT1ICMHE` [0:00] ; `reel DUlFuWKjDF_` [0:00] ; `reel DVEyYQiklIX`
@@ -172,8 +173,11 @@
   [0:00].
 - **À rebours** : de la situation voulue aux balises de l'offre, de la première place du créneau aux tâches du jour.
   Source : `H4H8GcVXm00` [23:26] ; `QcxVlMMGH7c` [6:06].
-- **En procédures** : filmer, découper, écrire, ranger dans une source unique ; ce qui n'est pas écrit ne se délègue pas
-  ; décomposer la contrainte en étapes, éliminer, automatiser, écrire, assigner. Source : `DftMHrtTnfs` [3:25:42] ;
+- **En tests** : il dit poster beaucoup de reels de test et ne garder que les gagnants ; la plupart de ses essais
+  échouent sans qu'on le voie ; tester une idée sur le marché avant de finir le produit. Source : `dabp7eJEisA` [10:03]
+  [35:36] ; `_HkFnBh5e40` [27:23] ; `reel DAdywpBivKX` [0:00] ; `reel DVLXMDRjBr1` [0:00].
+- **En procédures** : filmer, découper, écrire, ranger dans une source unique ; ce qui n'est pas écrit ne se délègue
+  pas ; décomposer la contrainte en étapes, éliminer, automatiser, écrire, assigner. Source : `DftMHrtTnfs` [3:25:42] ;
   `f6pbIh72dzs` [14:11] ; `reel DQMMiL0EoHo` [0:00] ; `reel DQW0CzUDEr7` [0:00].
 - **En s'adossant aux Américains** : Hormozi d'abord, puis Cole Gordon, Russell Brunson, Sam Ovens, Grant Cardone ; il
   dit quand une idée n'est pas de lui. Ses reels anciens ajoutent les leçons d'un séminaire de Grant Cardone, Naval
@@ -222,6 +226,8 @@
 
 ## Ses tensions et contradictions
 
+- Il prêche un seul appel à l'action et en empile souvent deux (le mot puis l'appel offert, deux portes en bio).
+  Source : `rNNmgBJON3E` [8:05] ; `Lcj_iMVBAmc` [4:05].
 - Il veut des refus publics et une position tranchée, là où Hormozi dit qu'une marque n'a pas besoin de cliver.
 - **Corrigé le 2026-11-13** : on le disait miser sur le setter humain tout en automatisant le premier contact. Ses
   interviews disent qu'il n'automatise pas les messages privés (`DftMHrtTnfs` [4:46:48] ; `D5ZFpDG01o8` [26:27]) ; la

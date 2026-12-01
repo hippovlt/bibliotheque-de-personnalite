@@ -3,8 +3,8 @@
 ## En une phrase
 
 Stratège américain de la marque personnelle, passé par l'équipe de Gary Vaynerchuk puis par les équipes de contenu
-d'Alex et Leila Hormozi, qui conseille aujourd'hui des fondateurs et des dirigeants sur une marque qui tient dans la
-durée et rapporte, et qui donne ses cours complets gratuitement sur YouTube.
+d'Alex et Leila Hormozi, qui conseille aujourd'hui des créateurs d'entreprise et des dirigeants sur une marque qui tient
+dans la durée et rapporte, et qui donne ses cours complets gratuitement sur YouTube.
 
 ## Repères
 
@@ -15,6 +15,7 @@ durée et rapporte, et qui donne ses cours complets gratuitement sur YouTube.
 | Entreprise | Ralston, présentée comme un cabinet de conseil (selon des descriptions de podcasts) ; nom exact et date de création non trouvés |
 | Où il publie | YouTube (@CalebRalston : 32 vidéos, dont cinq cours de deux à six heures, et 218 shorts, relevé du 2026-11-13), Instagram (@calebralston, 251 publications du 2024-10-27 au 2026-11-12), LinkedIn, podcasts où il est invité (44 depuis le 2023-11-13, dont un brésilien) |
 | Langue | anglais |
+| Public | créateurs d'entreprise et dirigeants qui ont ou auront une équipe, jusqu'aux entreprises à 30 M$ et plus ; il dit avoir écarté les créateurs seuls de sa cible (`uTKOJo42eKs`) |
 
 ## Parcours
 
@@ -41,7 +42,7 @@ durée et rapporte, et qui donne ses cours complets gratuitement sur YouTube.
 ## Ce qu'il dit de ses chiffres
 
 - Il dit que 68 000 abonnés Instagram gagnés sur des paysages ne réagissent pas à ce qu'il publie aujourd'hui : une
-  audience prise sur un sujet ne suit pas sur un autre (transcription non publiée).
+  audience prise sur un sujet ne suit pas sur un autre.
 - Il dit environ 92 000 à 93 000 abonnés YouTube gagnés en un an (`tohyZf7BmOs`, `630SzMU5xa8`).
 - Il dit 53 000 inscrits grâce à trois cahiers d'exercices (`rxcesc83P1I`) et plus de 500 candidatures pour travailler
   avec eux après son cours gratuit (`uTKOJo42eKs`).
@@ -49,3 +50,11 @@ durée et rapporte, et qui donne ses cours complets gratuitement sur YouTube.
   plus de mille clients idéaux en 2024 (`j-BpKlCGqE4`).
 - Le titre d'une de ses vidéos dit « 30 M d'abonnés » bâtis pour d'autres (`Z1irXWT7Aa8`) ; une page publique le reprend
   (transcription sozai.app) : à ne pas reprendre sans source primaire.
+
+## Pourquoi l'écouter
+
+Le seul des quatre qui pense la marque personnelle comme un système qui dure : parcours de marque, étang avant l'océan,
+cascade d'une vidéo pilier, fiche multiplicateur, 70/20/10, une plateforme en essai à la fois. Il est le contrepoids du
+volume : il défend le volume seulement comme phase d'apprentissage bornée. Depuis le 13/11, il est aussi la voix de
+l'équipe : recruter sur un goulot, accueillir, diriger des créatifs. Sa limite : il parle à des dirigeants qui ont une
+équipe et une audience américaine.
