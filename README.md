@@ -38,3 +38,7 @@ Quatre coachs pour Claude, chacun nourri des **idées publiques** d'un créateur
    avec les autres.
 
 Les agents lisent seulement : ils ne publient rien et ne décident rien à votre place.
+
+## Licence
+
+[Licence MIT](./LICENSE) pour les fiches, résumés, instructions et autres contributions originales de la bibliothèque dans la mesure où leurs auteurs détiennent les droits nécessaires. Les noms, marques, citations, œuvres et contenus des créateurs de référence ne sont pas relicenciés par ce dépôt : leurs droits et les conditions propres aux sources restent applicables. La licence ne constitue ni une affiliation, ni une approbation par les personnes étudiées.
