@@ -1,6 +1,6 @@
 # Bibliothèque de personnalités
 
-Quatre coachs pour Claude, chacun nourri des **idées publiques** d'un créateur qui enseigne le business et le contenu :
+Cinq coachs pour Claude, chacun nourri des **idées publiques** d'un créateur qui enseigne le business et le contenu :
 
 | Dossier | D'après | Ses sujets |
 |---|---|---|
@@ -8,6 +8,7 @@ Quatre coachs pour Claude, chacun nourri des **idées publiques** d'un créateur
 | `clouet/` | Matis Clouet | du contenu à l'appel, la prise de contact, l'équipe et les procédures |
 | `mickawu/` | Mickaël Wu (@mickawu) | ce qui fait regarder, la preuve montrée, Instagram comme lieu de vente |
 | `ralston/` | Caleb Ralston | la marque personnelle qui dure, la confiance, le rythme, l'équipe |
+| [`kallaway/`](./kallaway/) | Kane Kallaway | stratégie de contenu, accroches, storytelling et rétention |
 
 ## Ce que c'est, et ce que ce n'est pas
 
@@ -25,10 +26,11 @@ Quatre coachs pour Claude, chacun nourri des **idées publiques** d'un créateur
 - `VOIX.md` : sa façon de parler et d'écrire.
 - `CONSEILS.md` et `CONSEILS-*.md` : ses conseils par sujet, chacun avec sa source.
 - `SOURCES.md` : ce qui a été lu.
+- `ARBITRAGES.md` (lorsqu'il existe) : décisions publiques et évolution des positions.
 
 ## S'en servir comme agent Claude
 
-1. Copiez les quatre dossiers (`hormozi/`, `clouet/`, `mickawu/`, `ralston/`) à la racine de votre projet : les fiches
+1. Copiez les cinq dossiers (`hormozi/`, `clouet/`, `mickawu/`, `ralston/`, `kallaway/`) à la racine de votre projet : les fiches
    les lisent à cet endroit.
 2. Copiez les fiches de `agents/` dans le dossier `.claude/agents/` de votre projet. Si vous rangez les dossiers
    ailleurs, corrigez le chemin dans chaque fiche.
